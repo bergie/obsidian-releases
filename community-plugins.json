@@ -85769,5 +85769,12 @@
     "author": "Niko Wren",
     "description": "Local image, looping video and music backgrounds for the Rainbow theme, with multi-file libraries, play modes and URL support. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "nikowren/obsidian-background-changer"
+  },
+  {
+    "id": "obsidian-volvelle-annotations",
+    "name": "Volvelle Annotations",
+    "author": "Henri Bergius",
+    "description": "Annotations and marginalia for notes. Never edits the note text.",
+    "repo": "bergie/obsidian-volvelle-annotations"
   }
 ]
